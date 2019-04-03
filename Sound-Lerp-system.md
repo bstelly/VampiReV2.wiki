@@ -7,11 +7,13 @@ The basic rundown on how the system is supposed to be implemented is that when a
 ## **Scripts needed to set up lerp system by name:**
 
 LerpBehaviour.cs
+
 TriggerLerp.cs
 
 ## **Tags that are needed to use system correctly:**
 
 *Throwable*
+
 *Ground*
 
 ## **Instructions to setting up my Lerp system:**
