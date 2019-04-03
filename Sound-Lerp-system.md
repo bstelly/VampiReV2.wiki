@@ -25,11 +25,14 @@ TriggerLerp.cs
 
 3. The third thing you need is a second game object that will be used as the throwable.
 
-4. After determing the throwable object you need to assign the choosen object with this exact tag *Throwable*.
+**4.** After determing the throwable object you need to assign the choosen object with this exact tag *Throwable*.
 
-5. Make sure the object you have choosen to be the throwable has the following components attached to it.
-**A.** a sphere collider with the is Trigger option checked off.
-**B.** the script name LerpBehaviour
-    with this component do the following uncheck the check box right to the side of the component name this will make it so that when the scenc starts the throwables collider is not automatically lerping.
-    then you want to make sure the horzontal slider that this component has is all the way to left or that the text box to the left of the slider reads *0*.
-    then you to assign the throwable's sphere collider to the Throwable Obj Collider feild.
+**5.**Make sure the object you have choosen to be the throwable has the following components attached to it.
+**A.**a sphere collider with the is Trigger option checked off.
+
+**B.**the script name LerpBehaviour
+      with this component do the following uncheck the check box right to the side of the component name this will make 
+      it so that when the scenc starts the throwables collider is not automatically lerping.
+**C.**then you want to make sure the horzontal slider that this component has is all the way to left or that the text box 
+      to the left of the slider reads *0*.
+**D.**then you to assign the throwable's sphere collider to the Throwable Obj Collider feild.
