@@ -1,16 +1,21 @@
 #Sound Lerp System
 
 ##Sound Lerp System description:
+
 The basic rundown on how the system is supposed to be implemented is that when a object that has been deemed a throwable object hits the ground. The throwable objects collider will expand imitating the effect of a sound wave being sent out after a sound is made. Once the collider of the throwable reaches maximum size the collider will stop expanding and anything that gets caught inside of the area of the collider that has been deemed a sound listener will tell the debug log. The amount of time the collider of the throwable will expand is currently set to 5 seconds.
+
 ##Scripts needed to set up lerp system by name:
+
 LerpBehaviour.cs
 TriggerLerp.cs
 
 ##Tags that are needed to use system correctly:
+
 *Throwable*
 *Ground*
 
 ## Instructions to setting up my Lerp system:
+
 1. thing you'll need is a bottom plane that will be used as      the ground that has the exact tag of *Ground* .
 
 2. The second thing you'll need to do is make sure that your     ground plane has the following components:
