@@ -32,9 +32,9 @@ A.     A sphere collider with the is Trigger option checked off.
 
 B.     The script name LerpBehaviour
        with this component do the following uncheck the check box right to the side of the component name this will make 
-       it so that when the scenc starts the throwables collider is not automatically lerping.
+       it so that when the scene starts the throwables collider is not automatically lerping.
 
 C.     Then you want to make sure the horzontal slider that this component has is all the way to left or that the text box 
        to the left of the slider reads *0*.
 
-D.     Then you to assign the throwable's sphere collider to the Throwable Obj Collider feild.
+D.     Then you to assign the throwable's sphere collider to the  Collider feild.
