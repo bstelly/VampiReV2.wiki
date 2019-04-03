@@ -18,12 +18,12 @@ TriggerLerp.cs
 
 ## **Instructions to setting up my Lerp system:**
 
-1. thing you'll need is a bottom plane that will be used as      the ground that has the exact tag of *Ground* .
+**1.**thing you'll need is a bottom plane that will be used as      the ground that has the exact tag of *Ground* .
 
-2. The second thing you'll need to do is make sure that your     ground plane has the following components:
+**2. **The second thing you'll need to do is make sure that your     ground plane has the following components:
 **A.** a box collider  with the is Trigger option checked off.
 
-3. The third thing you need is a second game object that will be used as the throwable.
+**3. **The third thing you need is a second game object that will be used as the throwable.
 
 **4.** After determing the throwable object you need to assign the choosen object with this exact tag *Throwable*.
 
