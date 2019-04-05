@@ -1,1 +1,1 @@
-**Description:** The field of view for NPCs
+The field of view for NPCs
