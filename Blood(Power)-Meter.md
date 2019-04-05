@@ -2,7 +2,7 @@
 
 **Implementation:** A UI bar that will drain over time and with each use of the player's powers.
 
-## Depletion and Replenishing
+### Depletion and Replenishing
 
 The player's blood meter will deplete with each teleport or use of powers ((over time depletion?)). To replenish blood, the player will need to feed on NPCs. The blood depletion provides a resource
 management aspect so, the player will need to plan their moves carefully.
