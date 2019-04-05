@@ -1,0 +1,1 @@
+To feed on an NPC, grab
