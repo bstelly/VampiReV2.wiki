@@ -1,1 +1,1 @@
-rte
+Every room in the mansion is furnished. The furniture provides stealth advantages by giving the player things to hide behind.
