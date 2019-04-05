@@ -1,0 +1,1 @@
+When the player is either caught by guards or runs out of stamina/power.
