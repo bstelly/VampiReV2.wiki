@@ -1,0 +1,1 @@
+The mansion is where the game takes place. It consists of different rooms such as bedrooms, bathrooms, closets, dining rooms, hallways, and the main hall. The target NPC will be randomly placed in one of a few special rooms. It is up to the player to search for the right room that holds the target.
