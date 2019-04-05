@@ -1,0 +1,1 @@
+Stealth is one of the main mechanics in the game. To be stealthy is to remain unseen by the guards, and not teleporting or doing anything suspicious in front of the party guests.
