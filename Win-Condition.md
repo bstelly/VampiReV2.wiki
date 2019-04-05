@@ -1,0 +1,1 @@
+When the player manages to successfully assassinate the target NPC (and escape?).
